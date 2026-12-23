@@ -1,0 +1,17 @@
+{
+ "name": "Fart d’accroche",
+ "short_name": "Fart",
+ "lang": "fr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#3a1f86",
+ "theme_color": "#3a1f86",
+ "icons": [
+  {
+   "src": "icone.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
